@@ -1,0 +1,191 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>My Personal Portfolio</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+  <header class="navbar">
+    <a href="#top" class="logo">My<span>Portfolio.</span></a>
+    <nav>
+      <ul class="nav-links">
+        <li><a href="#top">Home</a></li>
+        <li><a href="#about">About</a></li>
+        <li><a href="#skills">Skills</a></li>
+        <li><a href="#projects">Projects</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <!-- HERO -->
+  <section class="hero" id="top">
+    <div class="hero-text">
+      <span class="badge">Available for Internship</span>
+      <p class="greeting">Hello, I am</p>
+      <h1>Juan Dela Cruz</h1>
+      <h2 class="role">Aspiring Web Developer</h2>
+      <p>I create modern, responsive and user-friendly websites that combine creativity, functionality and technology.</p>
+      <div class="btn-group">
+        <a href="#projects" class="btn btn-primary">View My Projects</a>
+        <a href="#contact" class="btn btn-outline">Contact Me</a>
+      </div>
+    </div>
+    <div class="hero-img">
+      <img src="resources/profile.jpg" alt="Juan Dela Cruz profile photo">
+    </div>
+  </section>
+
+  <!-- ABOUT -->
+  <section class="section" id="about">
+    <span class="label">Get to know me</span>
+    <h2>About Me</h2>
+    <p class="subtitle">A little background about who I am.</p>
+    <div class="card">
+      <p>I am a second-year Information Technology student interested in web development, programming and digital design. I enjoy learning new technologies and creating websites that provide meaningful experiences to users.</p>
+      <p>My goal is to become a professional web developer capable of developing innovative, accessible and responsive web applications.</p>
+      <h3>My Interests</h3>
+      <ul>
+        <li>Web Development</li>
+        <li>Graphic Design</li>
+        <li>Computer Programming</li>
+        <li>User Interface Design</li>
+      </ul>
+    </div>
+  </section>
+
+  <!-- SKILLS -->
+  <section class="section alt" id="skills">
+    <span class="label">What I can do</span>
+    <h2>My Skills</h2>
+    <p class="subtitle">Technologies and skills I am developing.</p>
+    <div class="grid">
+      <div class="skill-card">
+        <div class="skill-icon icon-html">HTML</div>
+        <h3>HTML5</h3>
+        <p>Creating semantic and well-structured webpage content.</p>
+        <span class="tag">Intermediate</span>
+      </div>
+      <div class="skill-card">
+        <div class="skill-icon icon-css">CSS</div>
+        <h3>CSS3</h3>
+        <p>Designing modern webpages using styles, layouts and animations.</p>
+        <span class="tag">Intermediate</span>
+      </div>
+      <div class="skill-card">
+        <div class="skill-icon icon-ui">UI</div>
+        <h3>Web Design</h3>
+        <p>Creating responsive, accessible and user-friendly interfaces.</p>
+        <span class="tag">Beginner</span>
+      </div>
+    </div>
+
+    <div style="margin-top: 60px;">
+      <span class="label">Continuous learning</span>
+      <h2>Learning Progress</h2>
+      <p class="subtitle">My current technical competencies.</p>
+      <div class="table-wrap">
+        <table>
+          <thead>
+            <tr>
+              <th>Technology</th>
+              <th>Proficiency</th>
+              <th>Status</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td>HTML5</td>
+              <td>Intermediate</td>
+              <td><span class="status done">Completed</span></td>
+            </tr>
+            <tr>
+              <td>CSS3</td>
+              <td>Intermediate</td>
+              <td><span class="status done">Completed</span></td>
+            </tr>
+            <tr>
+              <td>Responsive Design</td>
+              <td>Beginner</td>
+              <td><span class="status learning">Learning</span></td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+    </div>
+  </section>
+
+  <!-- PROJECTS -->
+  <section class="section" id="projects">
+    <span class="label">My recent work</span>
+    <h2>My Projects</h2>
+    <p class="subtitle">A collection of my web development activities.</p>
+    <div class="grid">
+
+      <a href="file1.html" class="project-card">
+        <div class="project-img">
+          <span class="featured">Featured</span>
+          <img src="resources/student-profile.jpg" alt="Student profile website">
+        </div>
+        <div class="project-body">
+          <span class="project-tag">HTML &amp; CSS</span>
+          <h3>Student Profile</h3>
+          <p>A personal profile webpage demonstrating CSS selectors, colors and typography.</p>
+          <span class="view-link">View Project &rarr;</span>
+        </div>
+      </a>
+
+      <a href="file2.html" class="project-card">
+        <div class="project-img">
+          <img src="resources/coffee-shop.jpg" alt="Coffee shop website">
+        </div>
+        <div class="project-body">
+          <span class="project-tag">Web Design</span>
+          <h3>Coffee Shop Website</h3>
+          <p>A promotional business webpage featuring product information and attractive visual styling.</p>
+          <span class="view-link">View Project &rarr;</span>
+        </div>
+      </a>
+
+      <a href="file3.html" class="project-card">
+        <div class="project-img">
+          <img src="resources/responsive-website.jpg" alt="Responsive website project">
+        </div>
+        <div class="project-body">
+          <span class="project-tag">Responsive Design</span>
+          <h3>Responsive Website</h3>
+          <p>A mobile-friendly website developed using Flexbox, CSS Grid and media queries.</p>
+          <span class="view-link">View Project &rarr;</span>
+        </div>
+      </a>
+
+    </div>
+  </section>
+
+  <!-- CONTACT -->
+  <section class="section alt" id="contact">
+    <span class="label">Let's connect</span>
+    <h2>Contact Me</h2>
+    <p class="subtitle">Have a question or a project in mind?</p>
+    <form class="contact-form">
+      <label for="name">Full Name</label>
+      <input type="text" id="name" placeholder="Enter your full name" required>
+
+      <label for="email">Email</label>
+      <input type="email" id="email" placeholder="Enter your email" required>
+
+      <label for="message">Message</label>
+      <textarea id="message" rows="5" placeholder="Write your message" required></textarea>
+
+      <button type="submit" class="btn btn-primary">Send Message</button>
+    </form>
+  </section>
+
+  <a href="#top" class="back-to-top" id="backToTop" aria-label="Back to top">&uarr;</a>
+
+  <script src="js/script.js"></script>
+</body>
+</html>
